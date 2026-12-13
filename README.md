@@ -174,13 +174,13 @@ Interested in software development, security research, or collaborating on inter
   <a href="https://github.com/Rikixz-0x2">
     <img src="https://img.shields.io/badge/GitHub-Rikixz--0x2-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
+  <a href="https://linkedin.com/in/rikixz">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://t.me/YOUR_USERNAME">
+  <a href="https://t.me/yunaonthetp">
     <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:rikixz67@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
